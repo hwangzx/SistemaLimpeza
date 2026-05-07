@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8c601a77-1f18-4fd2-9aec-818d8867b400" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/SistemaLimpeza.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requiriments.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/controllers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/controllers/produto_controller.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/databases/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/databases/estoque.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/databases/fornecedor.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/databases/funcionario.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/databases/produtos.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infraestrutura/services/geradorID.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/constructors/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/constructors/produtoConstructor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/handleProcess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/base_db.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/estoque_dao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/fornecedor_dao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/funcionario_dao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/DAO/produtos_dao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entitys/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entitys/estoque.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entitys/fornecedor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entitys/funcionario.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entitys/movimentacao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entitys/produto.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/entitys/sala.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/views/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/views/produto_View.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3D4kfWqa4izZlJEUeAFXGEu4wwS" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.base_db.executor&quot;: &quot;Run&quot;,
+    &quot;Python.estoque_dao.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fornecedor.executor&quot;: &quot;Run&quot;,
+    &quot;Python.funcionario.executor&quot;: &quot;Run&quot;,
+    &quot;Python.geradorID.executor&quot;: &quot;Run&quot;,
+    &quot;Python.produto_controle.executor&quot;: &quot;Run&quot;,
+    &quot;Python.produtos_dao.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\raissa.mgquispe\PycharmProjects\SistemaLimpeza\src\infraestrutura" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-1bde30d8e611-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.130" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8c601a77-1f18-4fd2-9aec-818d8867b400" name="Changes" comment="" />
+      <created>1777548832724</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777548832724</updated>
+    </task>
+    <servers />
+  </component>
+</project>
